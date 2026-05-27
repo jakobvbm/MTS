@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MTS | Mountainbiking Sponsor Showcase</title>
+  <meta name="description" content="Offizielle Mountainbike-Sponsoring Website für MTS. Erlebe atemberaubende Clips, Trails und pure Action. Built to Improve.">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header id="main-header">
+    <div class="nav-container">
+      <div class="logo-container" id="brand-logo">
+        <span class="logo-text">MTS</span>
+        <span class="logo-badge">Rider</span>
+      </div>
+      
+      <nav id="main-nav">
+        <ul class="nav-links">
+          <li class="nav-item">
+            <button class="nav-btn active" data-tab="home-tab" id="nav-home">Startseite</button>
+          </li>
+          <li class="nav-item">
+            <button class="nav-btn" data-tab="contact-tab" id="nav-contact">Kontaktieren</button>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Light/Dark Mode Switcher -->
+      <button class="theme-toggle-btn" id="theme-toggle" aria-label="Farbschema wechseln" title="Farbschema wechseln">
+        <span id="theme-icon-container">
+          <!-- Populated by JS: SVG Sun/Moon -->
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content Wrappers -->
+  <main id="app-container">
+
+    <!-- TAB 1: STARTSEITE -->
+    <div id="home-tab" class="page-section active">
+      
+      <!-- Premium Hero Banner -->
+      <section class="hero-section" id="hero-banner">
+        <!-- Loop background clip (Double_MTS.mp4 is clean and fast) -->
+        <video class="hero-video-bg" id="hero-video" autoplay muted playsinline preload="metadata">
+          <source src="Videos/Double_MTS.mp4" type="video/mp4">
+          Dein Browser unterstützt keine HTML5-Videos.
+        </video>
+        
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content">
+          <span class="hero-subtitle">MTS Sponsoring</span>
+          <h1 class="hero-title">
+            Built to <span>Improve.</span>
+          </h1>
+          <div class="hero-cta-group">
+            <button class="btn-primary" id="hero-cta-explore" onclick="document.querySelector('.showcase-container').scrollIntoView({behavior: 'smooth'})">
+              Clips ansehen
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <polyline points="19 12 12 19 5 12"></polyline>
+              </svg>
+            </button>
+            <button class="btn-secondary js-go-to-contact" id="hero-cta-contact">Jetzt Anfragen</button>
+          </div>
+        </div>
+
+        <div class="scroll-indicator" id="scroll-indicator" title="Herunterscrollen">
+          <span class="scroll-text">Scrollen</span>
+          <div class="scroll-mouse">
+            <div class="scroll-wheel"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Split Layout Showcase Grid -->
+      <section class="showcase-container" id="showcase-section">
+        
+        <!-- Left Sidebar Sticky Block -->
+        <div class="showcase-text-col" id="showcase-description-column">
+          <span class="showcase-eyebrow">Unsere Vision</span>
+          <h2 class="showcase-title" id="showcase-title-heading">
+            Mountainbiking ist mehr als ein Sport.
+          </h2>
+          <p class="showcase-desc">
+            Es ist eine Lebenseinstellung, das ständige Streben nach Verbesserung und die pure Lust am Limit. MTS unterstützt Rider dabei, Hürden zu nehmen, Style zu verfeinern und die unberührte Natur neu zu definieren. Jeder Sprung, jeder Trail und jeder Drop formt uns.
+          </p>
+          
+          <div class="sponsor-highlight-card" id="sponsor-card">
+            <h3 class="sponsor-title">Unterstützt durch MTS</h3>
+            <p class="sponsor-text">
+              Als treuer Partner im Mountainbike-Bereich steht MTS für Innovation, Zuverlässigkeit und High-Performance Equipment – gebaut für die härtesten Bedingungen im Schlamm, Staub und auf felsigen Höhen.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right Side: 4 Premium Portrait Video Cards -->
+        <div class="showcase-grid-col" id="video-grid-showcase">
+          
+          <!-- Card 1 -->
+          <div class="video-card" id="card-video-1">
+            <video class="video-card-player" loop muted playsinline preload="metadata">
+              <source src="Videos/Double_MTS.mp4" type="video/mp4">
+            </video>
+            <div class="video-card-overlay">
+              <div class="video-card-play-btn">
+                <svg viewBox="0 0 24 24">
+                  <path d="M8 5v14l11-7z"/>
+                </svg>
+              </div>
+              <h3 class="video-card-title">Double MTS Session</h3>
+              <p class="video-card-subtitle">Precision Airtime & Double Jumps</p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="video-card" id="card-video-2">
+            <video class="video-card-player" loop muted playsinline preload="metadata">
+              <source src="Videos/PXL_20260522_184818915.mp4" type="video/mp4">
+            </video>
+            <div class="video-card-overlay">
+              <div class="video-card-play-btn">
+                <svg viewBox="0 0 24 24">
+                  <path d="M8 5v14l11-7z"/>
+                </svg>
+              </div>
+              <h3 class="video-card-title">Street</h3>
+              <p class="video-card-subtitle">Street Action</p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="video-card" id="card-video-3">
+            <video class="video-card-player" loop muted playsinline preload="metadata">
+              <source src="Videos/dji_export_20260509_173404_1778340844103_editor.mp4" type="video/mp4">
+            </video>
+            <div class="video-card-overlay">
+              <div class="video-card-play-btn">
+                <svg viewBox="0 0 24 24">
+                  <path d="M8 5v14l11-7z"/>
+                </svg>
+              </div>
+              <h3 class="video-card-title">FPV Follow Shot</h3>
+              <p class="video-card-subtitle">Cinematic Chase Sequence</p>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="video-card" id="card-video-4">
+            <video class="video-card-player" loop muted playsinline preload="metadata">
+              <source src="Videos/dji_mimo_20260509_172506_0_1778340897754_video.mp4" type="video/mp4">
+            </video>
+            <div class="video-card-overlay">
+              <div class="video-card-play-btn">
+                <svg viewBox="0 0 24 24">
+                  <path d="M8 5v14l11-7z"/>
+                </svg>
+              </div>
+              <h3 class="video-card-title">First Person Aufnahmen</h3>
+              <p class="video-card-subtitle">Hautnahe FPV- & Helmkamera-Perspektiven</p>
+            </div>
+          </div>
+
+          <!-- Card 5 (Featured TikTok Video Mockup) -->
+          <div style="grid-column: 1 / -1; display: flex; justify-content: center; align-items: center; background: radial-gradient(circle at center, var(--bg-tertiary) 0%, var(--bg-primary) 100%); padding: 4rem 1rem; border-radius: 32px; border: 1px solid var(--border); overflow: hidden; margin-top: 1rem;">
+            
+            <div class="video-card tiktok-mockup" id="card-video-5" style="position: relative; width: 100%; max-width: 320px; aspect-ratio: 9/16; border-radius: 24px; overflow: hidden; border: 1px solid rgba(254, 44, 85, 0.3); box-shadow: 0 15px 40px rgba(254, 44, 85, 0.15); background: #000; cursor: pointer; transition: var(--transition-smooth);">
+              
+              <!-- Local HTML5 Video Tag -->
+              <video class="video-card-player" loop muted playsinline preload="metadata" style="width: 100%; height: 100%; object-fit: cover;">
+                <source src="Videos/lv_0_20260505140526.mp4" type="video/mp4">
+                Dein Browser unterstützt keine HTML5-Videos.
+              </video>
+
+              <!-- TikTok Style Floating Overlay -->
+              <div class="video-card-overlay" style="background: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0) 40%, rgba(0, 0, 0, 0.3) 100%);">
+                
+                <!-- TikTok badge top left -->
+                <div style="position: absolute; top: 1rem; left: 1rem; display: flex; align-items: center; gap: 0.5rem; pointer-events: none;">
+                  <span style="background: #fe2c55; color: #ffffff; font-size: 0.65rem; font-weight: 800; padding: 0.2rem 0.5rem; border-radius: 12px; font-family: var(--font-header); letter-spacing: 0.05rem; text-transform: uppercase;">TikTok</span>
+                </div>
+
+                <!-- TikTok floating sidebar mock indicators (likes, comments, share) -->
+                <div style="position: absolute; right: 0.75rem; bottom: 6rem; display: flex; flex-direction: column; gap: 1.25rem; align-items: center; pointer-events: none;">
+                  <!-- Profile icon -->
+                  <div style="width: 36px; height: 36px; border-radius: 50%; border: 1px solid #ffffff; background: #fe2c55; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 0.75rem; color: #fff;">MTS</div>
+                  <!-- Like -->
+                  <div style="display: flex; flex-direction: column; align-items: center; gap: 0.2rem;">
+                    <svg style="width: 26px; height: 26px; fill: #fe2c55;" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                    <span style="font-size: 0.65rem; font-weight: 600; color: #fff;">1.4k</span>
+                  </div>
+                  <!-- Comment -->
+                  <div style="display: flex; flex-direction: column; align-items: center; gap: 0.2rem;">
+                    <svg style="width: 24px; height: 24px; fill: #ffffff;" viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 9h12v2H6V9zm8 5H6v-2h8v2zm4-6H6V6h12v2z"/></svg>
+                    <span style="font-size: 0.65rem; font-weight: 600; color: #fff;">89</span>
+                  </div>
+                  <!-- Share -->
+                  <div style="display: flex; flex-direction: column; align-items: center; gap: 0.2rem;">
+                    <svg style="width: 24px; height: 24px; fill: #ffffff;" viewBox="0 0 24 24"><path d="M10 9V5l7 7-7 7v-4.1c-5 0-8.5 1.6-11 5.1 1-5 4-10 11-11z"/></svg>
+                    <span style="font-size: 0.65rem; font-weight: 600; color: #fff;">Share</span>
+                  </div>
+                </div>
+
+                <!-- Custom play button overlay -->
+                <div class="video-card-play-btn" style="background: rgba(254, 44, 85, 0.2); border-color: rgba(254, 44, 85, 0.4); color: #fe2c55; align-self: center; margin-bottom: 2rem;">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M8 5v14l11-7z"/>
+                  </svg>
+                </div>
+
+                <!-- Profile and caption at bottom -->
+                <div style="pointer-events: none; padding-right: 2rem;">
+                  <h3 class="video-card-title" style="font-size: 0.95rem; margin-bottom: 0.2rem; font-weight: 700; color: #fff;">@mts6438</h3>
+                  <p class="video-card-subtitle" style="font-size: 0.8rem; color: #e2e8f0; white-space: normal; line-height: 1.3;">Featured Ride – Neue MTS Action! ⚡ #mountainbike #mts #riding</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </div>
+
+    <!-- TAB 2: KONTAKTIEREN -->
+    <div id="contact-tab" class="page-section">
+      <section class="contact-section" id="contact-wrapper">
+        <div class="contact-card" id="contact-card-container">
+          
+          <!-- Left Info Panel -->
+          <div class="contact-info-panel" id="contact-details-sidebar">
+            <div class="contact-info-top">
+              <h2>MTS Rider <br>Sponsoring.</h2>
+              <p style="margin-bottom: 2rem; font-size: 0.95rem; line-height: 1.5; color: var(--text-secondary);">
+                Du willst Teil des MTS-Teams werden und Unterstützung für deine Rides erhalten? Folge einfach unserer Schritt-für-Schritt-Anleitung für deine Bewerbung:
+              </p>
+              
+              <!-- Step list container -->
+              <div class="sponsor-steps" style="display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 2.5rem;">
+                
+                <div class="step-item" style="display: flex; gap: 1rem; align-items: flex-start;">
+                  <span class="step-num" style="background: var(--accent); color: var(--bg-primary); width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.85rem; flex-shrink: 0; margin-top: 0.2rem;">1</span>
+                  <div>
+                    <h4 style="font-family: var(--font-header); font-size: 1rem; text-transform: uppercase; font-weight: 700; margin-bottom: 0.2rem;">Dein Clip & dein Alter</h4>
+                    <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.4;">Füge deiner Nachricht einen Link zu deinem besten Action-Clip bei (z. B. YouTube/Instagram) und verrate uns unbedingt, <strong>wie alt du bist</strong>!</p>
+                  </div>
+                </div>
+
+                <div class="step-item" style="display: flex; gap: 1rem; align-items: flex-start;">
+                  <span class="step-num" style="background: var(--accent); color: var(--bg-primary); width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.85rem; flex-shrink: 0; margin-top: 0.2rem;">2</span>
+                  <div>
+                    <h4 style="font-family: var(--font-header); font-size: 1rem; text-transform: uppercase; font-weight: 700; margin-bottom: 0.2rem;">Start-Budget & Sticker</h4>
+                    <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.4;">Zum Start statten wir dich mit exklusiven MTS-Stickern für dein Bike/Helm und einem kleinen Budget aus, um dein Talent direkt zu supporten.</p>
+                  </div>
+                </div>
+
+                <div class="step-item" style="display: flex; gap: 1rem; align-items: flex-start;">
+                  <span class="step-num" style="background: var(--accent); color: var(--bg-primary); width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.85rem; flex-shrink: 0; margin-top: 0.2rem;">3</span>
+                  <div>
+                    <h4 style="font-family: var(--font-header); font-size: 1rem; text-transform: uppercase; font-weight: 700; margin-bottom: 0.2rem;">Partnerschaft & Win-Win</h4>
+                    <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.4;">Zeig die Sticker in deinen Videos. Wenn du mit diesen Clips Geld verdienst, freuen wir uns über eine freiwillige Beteiligung (Höhe wählst du). Je erfolgreicher wir sind, desto mehr Support schicken wir dir!</p>
+                  </div>
+                </div>
+
+                <div class="step-item" style="display: flex; gap: 1rem; align-items: flex-start;">
+                  <span class="step-num" style="background: var(--accent); color: var(--bg-primary); width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.85rem; flex-shrink: 0; margin-top: 0.2rem;">4</span>
+                  <div>
+                    <h4 style="font-family: var(--font-header); font-size: 1rem; text-transform: uppercase; font-weight: 700; margin-bottom: 0.2rem;">Faire Absprachen</h4>
+                    <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.4;">Dir gefällt ein Teil des Deals nicht? Kein Problem, schreib es uns einfach! Wir passen den Sponsoring-Deal flexibel an dich an.</p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+            
+            <ul class="contact-details">
+              <li class="contact-detail-item">
+                <div class="contact-icon-wrapper">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                  </svg>
+                </div>
+                <div class="contact-detail-content">
+                  <span class="contact-label">E-Mail Adresse</span>
+                  <a href="mailto:jakob.r.a.rometsch@gmail.com" class="contact-value" id="direct-email-link">jakob.r.a.rometsch@gmail.com</a>
+                </div>
+              </li>
+            </ul>
+
+            <div class="contact-socials">
+              <h4 class="social-title">Folge der Action</h4>
+              <div class="social-links">
+                <a href="https://www.instagram.com/jakobmtb_mts/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6m8.9 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+                  </svg>
+                </a>
+                <a href="https://www.tiktok.com/@mts6438" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="TikTok">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.17-2.89-.74-3.94-1.78-.22-.22-.41-.47-.58-.73v7.02c0 3.7-2.62 7.24-6.42 7.48-3.8.24-7.44-2.22-7.89-6.01-.45-3.79 1.83-7.61 5.62-8.06 1.07-.13 2.15.08 3.12.59V.02z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+
+
+  <!-- Footer -->
+  <footer id="main-footer">
+    <div class="footer-container">
+      <div class="footer-logo">MTS</div>
+      <div class="footer-copy" id="footer-copyright">&copy; 2026 MTS Rider. Alle Rechte vorbehalten. Built to Improve.</div>
+    </div>
+  </footer>
+
+  <!-- App Main Script -->
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>

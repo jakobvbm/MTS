@@ -1,0 +1,22 @@
+{
+  "name": "mts-website",
+  "version": "1.0.0",
+  "description": "High-Quality, Simple & Responsive Sponsoring Website for MTS",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "mts",
+    "mountainbike",
+    "sponsoring",
+    "portfolio"
+  ],
+  "author": "Jakob Rometsch",
+  "license": "ISC",
+  "devDependencies": {
+    "vite": "^5.2.11"
+  }
+}
